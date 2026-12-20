@@ -10,6 +10,8 @@ Which files did a coding assistant ask to open while it was working on your READ
 
 ## Run the demo
 
+For a **Claude Code demonstration**, follow the [two-minute walkthrough](docs/claude-demo.md). It compares two runs of a monitored Python tool with the same prompt. The offline rehearsal works without a Claude account.
+
 Use Python 3.10 or newer. Clone or unzip the repository first. On Windows double-click **Start-Watchdog.cmd**. On macOS or Linux run **sh start-watchdog.sh**. The launcher sets up a virtual environment, installs the package if needed, runs a harmless fixture and opens a local dashboard. The first installation needs package access. Stop the dashboard with Ctrl+C.
 
 For a one-command CLI install with [pipx](https://pipx.pypa.io/), run this inside the checkout on any supported OS.
