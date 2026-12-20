@@ -1,0 +1,6 @@
+# Add to the built-in sensitive paths with --rules examples/rules.yaml
+sensitive:
+  Payroll spreadsheet: ['payroll*.xlsx', '*.salary']
+  Internal reports: ['board-reports']
+allow: []
+exceptions: []

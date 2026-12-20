@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-watchdog-local"
+version = "0.1.0"
+description = "Local file activity review for agent sessions"
+requires-python = ">=3.10"
+dependencies = ["PyYAML>=6.0", "psutil>=5.9"]
+[project.optional-dependencies]
+windows = ["pywintrace==0.2.0; sys_platform == 'win32'"]
+train = ["scikit-learn>=1.4,<2"]
+[project.scripts]
+watchdog = "agent_watchdog.cli:main"
+[tool.setuptools]
+packages = ["agent_watchdog"]
+[tool.setuptools.package-data]
+agent_watchdog = ["*.yaml", "*.json", "hooks/*.py", "hooks/*.cjs","web/*"]

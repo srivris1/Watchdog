@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Watchdog · Session review</title>
+<link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head><body>
+<header><div class="wrap nav">
+<svg width="33" height="36" fill="none" viewBox="0 0 34 38" aria-hidden="true"><path d="M3 4L17 1L31 4V19Q30 29 17 36Q4 29 3 19Z" stroke="#62e1be" stroke-width="2.6"/><path stroke="#62e1be" stroke-width="2.4" stroke-linejoin="round" d="M3 18H10L14 11L19 24L23 17H31"/></svg>
+<strong>Watchdog</strong><span class="divider"></span><span class="navtext">Session review</span>
+<span class="local">Local only</span><button id="notify">Enable alerts</button>
+</div></header>
+<main class="wrap">
+<div id="notice" role="status"></div>
+<div id="empty" hidden><h1>Start your first session</h1><p>Run <code>watchdog demo</code> in a terminal. The session will appear here.</p></div>
+<section id="workspace" hidden>
+<div class="top"><div><small>AGENT SESSION</small><h1 id="name"></h1><div id="meta"></div></div>
+<div class="actions"><select id="session" aria-label="Choose session"></select><a id="download" download>↓ &nbsp; Export JSONL</a></div></div>
+<div class="stats" id="stats"></div>
+<div class="panel"><div class="panelhead"><h2>File activity</h2>
+<div class="tools"><input id="search" type="search" placeholder="Search paths or processes" aria-label="Search paths or processes">
+<select id="op" aria-label="Filter operation"><option value="">All operations</option><option>read</option><option>write</option><option>delete</option><option>rename</option><option>open</option></select>
+<select id="order" aria-label="Sort events"><option value="">Timeline</option><option value="score">Highest score</option></select></div></div>
+<div class="filters"><div id="tabs"></div><label><input type="checkbox" id="runtime"> Include runtime files</label></div>
+<div class="table"><table><thead><tr><th>Time</th><th>Operation</th><th>File path</th><th>Process / PID</th><th>Severity</th><th>Score</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="bottom"><span id="result"></span><div><button id="prev">Previous</button> <button id="next">Next</button></div></div></div>
+<footer id="coverage"></footer></section></main>
+<dialog id="detail"><form method="dialog"><button>Close</button></form><small>EVENT DETAILS</small><h2 id="why"></h2><dl id="facts"></dl><p>The score ranks review priority. The path rules determine severity.</p></dialog>
+</body></html>

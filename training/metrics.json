@@ -1,0 +1,14 @@
+{
+  "data": "synthetic, held-out path templates",
+  "training": 12800,
+  "test": 3200,
+  "threshold": 0.5,
+  "tp": 1145,
+  "fp": 163,
+  "fn": 134,
+  "tn": 1758,
+  "precision": 0.8753822629969419,
+  "recall": 0.8952306489444879,
+  "false_alarm_rate": 0.08485163977095263,
+  "roc_auc": 0.9483294186024268
+}

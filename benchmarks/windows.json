@@ -1,0 +1,20 @@
+{
+  "os": "Windows 11",
+  "python": "3.13.7",
+  "files": 500,
+  "pairs": 7,
+  "baseline": {
+    "elapsed_ms": 259.57,
+    "peak_rss_MiB": 19.41,
+    "cpu_ms": 203.12,
+    "median_read_us": 139.05,
+    "p95_read_us": 194.04
+  },
+  "portable": {
+    "elapsed_ms": 707.87,
+    "peak_rss_MiB": 49.45,
+    "cpu_ms": 515.62,
+    "median_read_us": 132.7,
+    "p95_read_us": 239.97
+  }
+}
